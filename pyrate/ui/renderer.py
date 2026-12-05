@@ -2,7 +2,7 @@
 import os
 import pygame
 import math
-from pyrate.settings import SCREEN_WIDTH, SCREEN_HEIGHT, FPS, DEBUG_MODE
+from pyrate.settings import SCREEN_WIDTH, SCREEN_HEIGHT, FPS, DEBUG_MODE, INPUT_MODE
 from pyrate.engine.game import Game
 from pyrate.ui.animation import AnimatedEffect
 
@@ -73,6 +73,7 @@ def run_game():
     pygame.display.set_caption("PyRate")
     clock = pygame.time.Clock()
     game = Game()
+    game.control_mode = INPUT_MODE
     debug = DEBUG_MODE
     effects = []
 
